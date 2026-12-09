@@ -18,5 +18,4 @@ Selected contributions:
 
 | Project | About |
 | --- | --- |
-| [Petrichor](https://github.com/YYF233333/Petrichor) | A statically typed scripting language for Godot 4, with GDScript-like syntax, scene-aware checking and editor integration. [0.1 is available for early feedback](https://github.com/YYF233333/Petrichor/releases/tag/v0.1.0). |
-| [Vorton](https://github.com/vorton-lang/vorton) | An in-development programming language and compiler, implemented in Rust and compiling to native programs through C11. |
+| [Petrichor](https://github.com/YYF233333/Petrichor) | A statically typed scripting language for Godot 4 that keeps GDScript's syntax, with scene-aware checking, editor integration and two-way GDScript migration. Ships as a GDExtension for Godot 4.4+ (desktop, Android and Web export); latest release: [0.4.0](https://github.com/YYF233333/Petrichor/releases/tag/v0.4.0) (0.x preview). |
